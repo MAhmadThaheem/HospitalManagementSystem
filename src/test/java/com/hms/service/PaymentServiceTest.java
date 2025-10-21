@@ -81,6 +81,7 @@ public class PaymentServiceTest {
     }
 
     @Test
+    @Tag("fast")
     @Order(8)
     void testRefund_ZeroAmount_Throws() {
         paymentService.acceptPayment(50.0);
@@ -88,6 +89,7 @@ public class PaymentServiceTest {
     }
 
     @Test
+    @Tag("fast")
     @Order(9)
     void testRefund_NegativeAmount_Throws() {
         paymentService.acceptPayment(50.0);
@@ -95,6 +97,7 @@ public class PaymentServiceTest {
     }
 
     @Test
+    @Tag("fast")
     @Order(10)
     void testAcceptPayment_RoundingPrecision() {
         paymentService.acceptPayment(100.005);
@@ -102,6 +105,7 @@ public class PaymentServiceTest {
     }
 
     @Test
+    @Tag("fast")
     @Order(11)
     void testThreadSafety_UnderConcurrentAccess() throws InterruptedException {
         int threads = 20;

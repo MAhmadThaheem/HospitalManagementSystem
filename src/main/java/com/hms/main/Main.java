@@ -8,7 +8,11 @@ import java.time.*;
 import java.util.*;
 
 public class Main extends JFrame {
-    private final AppointmentService appointmentService = new AppointmentService();
+    /**
+	 * 
+	 */
+	private static final long serialVersionUID = 1L;
+	private final AppointmentService appointmentService = new AppointmentService();
     private final InventoryService inventoryService = new InventoryService();
     private final InsuranceService insuranceService = new InsuranceService();
     private final BillingService billingService = new BillingService();
